@@ -54,6 +54,7 @@ metas:
     puzzle: https://www.sgpuzzlehunt.com/2017/puzzles/r1meta.pdf
     solution: https://www.sgpuzzlehunt.com/2017/solutions/r1meta-sol.pdf
   - year: 2017
+    title: A Typewritten Board
     feeders:
       - HOUGH
       - PRISE
@@ -65,7 +66,7 @@ metas:
     tags:
       - syntactic
     flavor: A few words and numbers were neatly typewritten on a misplaced board on the table.
-    note: The puzzle title is A Typewritten Board. The words are followed by the numbers 4, 10, 5, 7, 10, respectively.
+    note: The words are followed by the numbers 4, 10, 5, 7, 10, respectively.
     puzzle: https://www.sgpuzzlehunt.com/2017/puzzles/r1p6.pdf
     solution: https://www.sgpuzzlehunt.com/2017/solutions/r1p6-sol.pdf
   - year: 2025

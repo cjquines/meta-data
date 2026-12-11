@@ -46,6 +46,10 @@
             ],
             "description": "Year of hunt, like 2000 or \"Spring 2000\"."
           },
+          "title": {
+            "description": "Puzzle title, if it exists.",
+            "type": "string"
+          },
           "feeders": {
             "minItems": 1,
             "type": "array",
@@ -98,7 +102,7 @@
             "type": "string"
           },
           "note": {
-            "description": "Additional info needed to solve the puzzle (like its title).",
+            "description": "Additional info needed to solve the puzzle.",
             "type": "string"
           },
           "puzzle": {

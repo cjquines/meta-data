@@ -2,6 +2,7 @@
 hunt: Brown
 metas:
   - year: 2025
+    title: Six Degrees
     feeders:
       - BIRD
       - CONFIRMATION
@@ -17,7 +18,6 @@ metas:
       - semantic
       - movies
     flavor: Your documentary is in trouble... your subjects are all paid actors! How can you fix your movie and save your leads' bacon?
-    note: The puzzle title is Six Degrees.
     puzzle: https://2025.brownpuzzlehunt.com/puzzle/six-degrees
     solution: https://2025.brownpuzzlehunt.com/puzzle/six-degrees/solution
   - year: 2026

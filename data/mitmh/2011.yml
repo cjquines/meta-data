@@ -63,6 +63,7 @@ metas:
     puzzle: http://web.mit.edu/puzzle/www/2011/puzzles/mega_man/minus.html
     solution: http://web.mit.edu/puzzle/www/2011/puzzles/mega_man/meta/minus.html
   - year: 2011
+    title: Triforce of Fellowship
     feeders:
       - FLOOD
       - DIORAMIC
@@ -78,10 +79,10 @@ metas:
     tags:
       - syntactic
       - letter change
-    note: The meta title is Triforce of Fellowship.
     puzzle: http://web.mit.edu/puzzle/www/2011/puzzles/zelda/
     solution: http://web.mit.edu/puzzle/www/2011/puzzles/zelda/meta/fellowship.html
   - year: 2011
+    title: Triforce of Holiness
     feeders:
       - ABSOLUTE AUTHORITY
       - CANADA
@@ -96,10 +97,10 @@ metas:
       - CREATURES
     tags:
       - semantic
-    note: The meta title is Triforce of Holiness.
     puzzle: http://web.mit.edu/puzzle/www/2011/puzzles/zelda/
     solution: http://web.mit.edu/puzzle/www/2011/puzzles/zelda/meta/holiness.html
   - year: 2011
+    title: Triforce of Inspiration
     feeders:
       - THE FIRST NOEL
       - LAST SONNET
@@ -114,7 +115,6 @@ metas:
       - POLLINATE
     tags:
       - semantic
-    note: The meta title is Triforce of Inspiration.
     puzzle: http://web.mit.edu/puzzle/www/2011/puzzles/zelda/
     solution: http://web.mit.edu/puzzle/www/2011/puzzles/zelda/meta/inspiration.html
   - year: 2011
@@ -174,6 +174,7 @@ metas:
     puzzle: http://web.mit.edu/puzzle/www/2011/puzzles/katamari_damacy/
     solution: http://web.mit.edu/puzzle/www/2011/puzzles/katamari_damacy/meta/small.html
   - year: 2011
+    title: Mario Bros.
     feeders:
       - BARBARIOUS
       - METALLURGICAL
@@ -190,7 +191,6 @@ metas:
     tags:
       - syntactic
       - substring
-    note: The round title is Mario Bros.
     puzzle: http://web.mit.edu/puzzle/www/2011/puzzles/mega_man/meta_testing/
     solution: http://web.mit.edu/puzzle/www/2011/puzzles/mega_man/meta_testing/answer/
   - year: 2011
@@ -210,6 +210,7 @@ metas:
     puzzle: http://web.mit.edu/puzzle/www/2011/puzzles/mega_man/meta_testing/
     solution: http://web.mit.edu/puzzle/www/2011/puzzles/mega_man/meta_testing/answer/
   - year: 2011
+    title: Q*BERT
     feeders:
       - ARA
       - BARBERING
@@ -224,6 +225,5 @@ metas:
     tags:
       - syntactic
       - letter change
-    note: The round title is Q*BERT.
     puzzle: http://web.mit.edu/puzzle/www/2011/puzzles/mega_man/meta_testing/
     solution: http://web.mit.edu/puzzle/www/2011/puzzles/mega_man/meta_testing/answer/

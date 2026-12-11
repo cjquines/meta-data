@@ -2,6 +2,7 @@
 hunt: MITMH
 metas:
   - year: 2023
+    title: The King
     feeders:
       - KO-D SIX MAN TAG TEAM CHAMPIONSHIP
       - DENSITY FUNCTION
@@ -17,7 +18,6 @@ metas:
       - syntactic
       - semantic
     flavor: The biggest attraction of the Natural History Collection isn’t in the main hall, where you expected it to be. What did the curators do to it?
-    note: The round title is Natural History Collection. The puzzle title is The King.
     puzzle: https://puzzles.mit.edu/2023/interestingthings.museum/puzzles/the-king
     solution: https://puzzles.mit.edu/2023/interestingthings.museum/solutions/the-king
   - year: 2023

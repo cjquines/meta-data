@@ -2,6 +2,7 @@
 hunt: MITMH
 metas:
   - year: 2026
+    title: Name That Tune
     feeders:
       - ACE DOUBLETON
       - AMERICAN IDOL
@@ -21,7 +22,6 @@ metas:
       - substring
       - music
     flavor: I have a relatively good feeling about this.
-    note: The puzzle title is Name That Tune.
     puzzle: https://puzzles.mit.edu/2026/hunt/puzzles/name_that_tune/
     solution: https://puzzles.mit.edu/2026/hunt/puzzles/name_that_tune/solution/
   - year: 2026

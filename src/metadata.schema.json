@@ -4,6 +4,10 @@
   "items": {
     "type": "object",
     "properties": {
+      "title": {
+        "description": "Puzzle title, if it exists.",
+        "type": "string"
+      },
       "feeders": {
         "minItems": 1,
         "type": "array",
@@ -56,7 +60,7 @@
         "type": "string"
       },
       "note": {
-        "description": "Additional info needed to solve the puzzle (like its title).",
+        "description": "Additional info needed to solve the puzzle.",
         "type": "string"
       },
       "source": {

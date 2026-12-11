@@ -9,6 +9,7 @@ type Filters = {
   hunt?: string;
   year?: Year;
   tags: string[];
+  title?: "yes" | "no";
   note?: "yes" | "no";
   flavor?: "yes" | "no";
   minFeeders?: number;
@@ -43,6 +44,8 @@ const matches = (meta: Meta, filters: Filters) =>
     filters.hunt === undefined || filters.hunt === meta.source.hunt,
     filters.year === undefined || filters.year === meta.source.year,
     filters.tags.every((tag) => (meta.tags as string[]).includes(tag)),
+    filters.title !== "yes" || meta.title,
+    filters.title !== "no" || !meta.title,
     filters.note !== "yes" || meta.note,
     filters.note !== "no" || !meta.note,
     filters.flavor !== "yes" || meta.flavor,
@@ -197,6 +200,14 @@ const FiltersPanel = ({
       }}
     />
     <FilterOptions
+      label="Has title:"
+      options={yesNo}
+      isSelected={(opt) => filters.title === opt}
+      onToggle={(opt, selected) => {
+        setFilters({ ...filters, title: selected ? undefined : opt });
+      }}
+    />
+    <FilterOptions
       label="Has note:"
       options={yesNo}
       isSelected={(opt) => filters.note === opt}
@@ -280,8 +291,9 @@ const Submit = ({ answer }: { answer: string[] }) => {
   );
 };
 
-const Body = ({ flavor, feeders, note }: Meta) => (
+const Body = ({ title, flavor, feeders, note }: Meta) => (
   <div className="body">
+    {title && <h2 className="title">{title}</h2>}
     {note && (
       <p className="note">
         <i>Note:</i> {note}

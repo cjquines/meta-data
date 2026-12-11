@@ -2,6 +2,7 @@
 hunt: Silph
 metas:
   - year: 2021
+    title: Candela's Mystic Correspondence
     feeders:
       - ENVIRONMENT
       - EXCEPT
@@ -15,10 +16,11 @@ metas:
     tags:
       - syntactic
     flavor: Candela looks upset. "I've spoken to Blanche, one-to-one—through words, via letters—I've even written poetry about our teams coexisting! But she's been very frosty towards me... how should I respond to her replies?"
-    note: The meta title is Candela's Mystic Correspondence. The hunt is about Pokemon Go.
+    note: The hunt is about Pokemon Go.
     puzzle: https://2021.silphpuzzlehunt.com/puzzle/candelas-mystic-correspondence
     solution: https://2021.silphpuzzlehunt.com/solution/candelas-mystic-correspondence
   - year: 2021
+    title: Blanche's Social Instinct
     feeders:
       - DREAMINESS
       - FLOW STATE
@@ -33,7 +35,6 @@ metas:
       - syntactic
       - substring
     flavor: Blanche looks concerned. "I've heard Spark's units have been mixing in amongst our organization... how can I remain cool about this situation?"
-    note: The meta title is Blanche's Social Instinct.
     puzzle: https://2021.silphpuzzlehunt.com/puzzle/blanches-social-instinct
     solution: https://2021.silphpuzzlehunt.com/solution/blanches-social-instinct
   - year: 2021

@@ -2,6 +2,7 @@
 hunt: Edric
 metas:
   - year: 2021
+    title: A Technicolor Genesis
     feeders:
       - ARCHEOLOGY
       - CACHEPOT
@@ -36,10 +37,11 @@ metas:
       - syntactic
       - semantic
       - music
-    note: The puzzle title is A Technicolor Genesis. DREAMCOAT is italicized. Below the list is 1-2-7, 2-1-2, 3-2-3, 4-1-4, 5-1-5.
+    note: DREAMCOAT is italicized. Below the list is 1-2-7, 2-1-2, 3-2-3, 4-1-4, 5-1-5.
     puzzle: http://happinessboard.com/2021truzzlehunt/Hints_files/Red-II-II-I.pdf
     solution: http://happinessboard.com/2021truzzlehunt/Hints_files/Red-II-II-I_Solution.pdf
   - year: 2022
+    title: Hear Ye, Hear Ye!
     feeders:
       - PNEUMATIC SIGN
       - GREAT MAIZE DISPLAY
@@ -56,6 +58,5 @@ metas:
     tags:
       - syntactic
       - phonetic
-    note: The puzzle title is Hear Ye, Hear Ye!
     puzzle: http://happinessboard.com/2022puzzlehunt/puzzles_files/Hear-Ye-Hear-Ye.pdf
     solution: http://happinessboard.com/2022puzzlehunt/puzzles_files/HYHY_Solution.pdf

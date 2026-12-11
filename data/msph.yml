@@ -73,6 +73,7 @@ metas:
     puzzle: https://puzzle.university/puzzle/the-olympics.html
     solution: https://puzzle.university/solution/the-olympics.html
   - year: 2023
+    title: The Olympics
     feeders:
       - CROSSBAR
       - JOE GIBBS
@@ -83,6 +84,5 @@ metas:
       - BEAU
     tags:
       - syntactic
-    note: The puzzle title is The Olympics.
     puzzle: https://puzzle.university/puzzle/the-olympics.html
     solution: https://puzzle.university/solution/the-olympics.html

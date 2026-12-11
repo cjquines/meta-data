@@ -95,6 +95,7 @@ metas:
     puzzle: http://web.mit.edu/puzzle/www/2016/round/dreamtime/
     solution: http://web.mit.edu/puzzle/www/2016/round/dreamtime/solution/day5.html
   - year: 2016
+    title: Pam Ewing
     feeders:
       - KARIN INGEL-ANKER
       - LIZ LEMON GREEK FROZEN YOGURT
@@ -108,6 +109,5 @@ metas:
     tags:
       - syntactic
       - substring
-    note: The round title is Pam Ewing.
     puzzle: http://web.mit.edu/puzzle/www/2016/round/pam_ewing/
     solution: http://web.mit.edu/puzzle/www/2016/round/pam_ewing/solution/

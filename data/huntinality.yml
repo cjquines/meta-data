@@ -150,6 +150,7 @@ metas:
     puzzle: https://www.huntinality.com/puzzles/how_many_reps
     solution: https://www.huntinality.com/solutions/how_many_reps
   - year: 2023
+    title: How Many Reps?
     feeders:
       - BUG EATING
       - RAZORBACK
@@ -161,6 +162,5 @@ metas:
       - GO DOWN
     tags:
       - semantic
-    note: The puzzle title is How Many Reps?
     puzzle: https://www.huntinality.com/puzzles/how_many_reps
     solution: https://www.huntinality.com/solutions/how_many_reps

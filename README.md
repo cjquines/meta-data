@@ -15,6 +15,7 @@ metas:
   - year: |
       year of hunt. for hunts that run multiple times
       a year, can be something like "Spring 20XX"
+    title: title of the puzzle
     feeders:
       - list of feeders
       - in alphabetical order,
@@ -31,7 +32,7 @@ metas:
     flavor: flavor text
     note: |
       any additional info necessary to solve the meta using
-      just the above information, e.g. puzzle title
+      just the above information
     puzzle: URL
     solution: URL
 ```
@@ -41,6 +42,7 @@ The compiled JSON instead has a list like:
 ```json
 [
   {
+    "title": "Title",
     "feeders": ["FEEDERS", "…"],
     "answer": ["ANSWERS", "…"],
     "tags": ["syntactic", "…"],

@@ -27,6 +27,7 @@ metas:
     puzzle: http://www.markhalpin.com/labintpage/liritual.html
     solution: http://www.markhalpin.com/labintpage/solutions/ritualsol.html
   - year: 2010
+    title: Chamber of Fire
     feeders:
       - AFRICANUS
       - AMAZINGLY
@@ -40,10 +41,10 @@ metas:
     tags:
       - semantic
       - substring
-    note: The meta title is Chamber of Fire.
     puzzle: http://www.markhalpin.com/puzzles/wisht/wtanswers/fire.html
     solution: http://www.markhalpin.com/puzzles/wisht/wtsolutions/firesol.pdf
   - year: 2010
+    title: Chamber of Ice
     feeders:
       - ALTERNATIVE
       - BASMATI
@@ -59,10 +60,10 @@ metas:
       - semantic
       - syntactic
       - substring
-    note: The meta title is Chamber of Ice.
     puzzle: http://www.markhalpin.com/puzzles/wisht/wtanswers/ice.html
     solution: http://www.markhalpin.com/puzzles/wisht/wtsolutions/icesol.pdf
   - year: 2010
+    title: Chamber of Blades
     feeders:
       - AIRS
       - ASPIRER
@@ -77,6 +78,5 @@ metas:
       - IRON SIDES
     tags:
       - syntactic
-    note: The meta title is Chamber of Blades.
     puzzle: http://www.markhalpin.com/puzzles/wisht/wtanswers/blades.html
     solution: http://www.markhalpin.com/puzzles/wisht/wtsolutions/bladessol.pdf

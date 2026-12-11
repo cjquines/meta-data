@@ -37,6 +37,7 @@ metas:
     puzzle: http://web.mit.edu/puzzle/www/2012/puzzles/okla_holmes_a/
     solution: http://web.mit.edu/puzzle/www/2012/puzzles/okla_holmes_a/solution/
   - year: 2012
+    title: Into the Woodstock
     feeders:
       - ARIGATO GOZAIMASU
       - BAKING SODA
@@ -57,7 +58,6 @@ metas:
       - RAPUNZEL HAS A FRO
     tags:
       - semantic
-    note: The round title is Into the Woodstock.
     puzzle: http://web.mit.edu/puzzle/www/2012/puzzles/into_the_woodstock/
     solution: http://web.mit.edu/puzzle/www/2012/puzzles/into_the_woodstock/solution/
   - year: 2012
@@ -82,6 +82,7 @@ metas:
     puzzle: http://web.mit.edu/puzzle/www/2012/puzzles/mayan_fair_lady/
     solution: http://web.mit.edu/puzzle/www/2012/puzzles/mayan_fair_lady/solution/
   - year: 2012
+    title: Phantom of the Operator
     feeders:
       - FIRESTONE
       - CLINTON
@@ -96,7 +97,6 @@ metas:
       - DIAL TONE RECITATIVE
     tags:
       - syntactic
-    note: The round title is Phantom of the Operator.
     puzzle: http://web.mit.edu/puzzle/www/2012/puzzles/phantom_of_the_operator/
     solution: http://web.mit.edu/puzzle/www/2012/puzzles/phantom_of_the_operator/solution/
   - year: 2012

@@ -54,6 +54,7 @@ export const RawMeta = z.strictObject({
   year: z
     .union([z.int(), z.string()])
     .describe('Year of hunt, like 2000 or "Spring 2000".'),
+  title: z.string().optional().describe("Puzzle title, if it exists."),
   feeders: z
     .array(Answerized)
     .min(1)
@@ -72,7 +73,7 @@ export const RawMeta = z.strictObject({
   note: z
     .string()
     .optional()
-    .describe("Additional info needed to solve the puzzle (like its title)."),
+    .describe("Additional info needed to solve the puzzle."),
   puzzle: z.url().describe("URL to puzzle page."),
   solution: z.url().describe("URL to solution page."),
 });

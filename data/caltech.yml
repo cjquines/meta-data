@@ -2,6 +2,7 @@
 hunt: Caltech
 metas:
   - year: 2018
+    title: Too Little to Do
     feeders:
       - CIRQUE DU SOLEIL
       - CROSSING OVER
@@ -16,10 +17,10 @@ metas:
       - syntactic
       - substring
     flavor: You think to yourself how you wanted to go to the local museum today, for example, or maybe apply for some jobs. But there's so much info online!
-    note: The meta title is Too Little to Do.
     puzzle: http://2018.caltechpuzzlehunt.org/puzzle/too-little-to-do/index.html
     solution: http://2018.caltechpuzzlehunt.org/solution/too-little-to-do/index.html
   - year: 2018
+    title: The Dodecahedron's Advent Calendar
     feeders:
       - BANDAIDS
       - CHINSTRAP
@@ -39,6 +40,5 @@ metas:
       - syntactic
       - substring
     flavor: Do you think this happens every day?
-    note: The meta title is The Dodecahedron's Advent Calendar.
     puzzle: http://2018.caltechpuzzlehunt.org/puzzle/the-dodecahedrons-advent-calendar/index.html
     solution: http://2018.caltechpuzzlehunt.org/solution/the-dodecahedrons-advent-calendar/index.html

@@ -2,6 +2,7 @@
 hunt: teammate
 metas:
   - year: 2020
+    title: Alone? Play Along
     feeders:
       - BASTILLE DAWN
       - DIY TEA
@@ -17,6 +18,5 @@ metas:
       - semantic
       - phrases
       - letter change
-    note: The meta title is Alone? Play Along.
     puzzle: https://2020.teammatehunt.com/puzzles/alone-play-along
     solution: https://2020.teammatehunt.com/solutions/alone-play-along

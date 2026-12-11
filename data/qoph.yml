@@ -2,6 +2,7 @@
 hunt: QOPH
 metas:
   - year: 2022
+    title: Inside Out
     feeders:
       - AMMUNITION
       - DODGE MINIVAN
@@ -14,6 +15,6 @@ metas:
     tags:
       - syntactic
       - substring
-    note: The puzzle title is Inside Out; the page has the words sign, one, ruler, month, positive, animal.
+    note: The page has the words sign, one, ruler, month, positive, animal.
     puzzle: https://hunts.timwi.de/qoph/puzzle/inside-out
     solution: https://hunts.timwi.de/qoph/puzzle/solution/inside-out

@@ -2,6 +2,7 @@
 hunt: MITMH
 metas:
   - year: 2025
+    title: The Boardwalk
     feeders:
       - DEVILS MARBLES
       - FROM RUSSIA WITH LOVE
@@ -16,7 +17,6 @@ metas:
       - semantic
       - overlapping
     flavor: You walk around, starting at local attractions and leaving a print with each step, keeping an eye on where your steps overlap. How should we discover what Katrina was up to at the Boardwalk?
-    note: The puzzle title is The Boardwalk.
     puzzle: https://puzzles.mit.edu/2025/hunt/puzzles/the_boardwalk
     solution: https://puzzles.mit.edu/2025/hunt/puzzles/the_boardwalk/solution
   - year: 2025

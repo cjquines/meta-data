@@ -2,6 +2,7 @@
 hunt: MITMH
 metas:
   - year: 2013
+    title: This Page Intentionally Left Blank
     feeders:
       - MAP OF THE WORLD
       - THE COMPUTER
@@ -17,6 +18,5 @@ metas:
       - ACRE
     tags:
       - semantic
-    note: The puzzle title is This Page Intentionally Left Blank.
     puzzle: http://web.mit.edu/puzzle/www/2013/coinheist.com/oceans_11/this_page_intentionally_left_blank/index.html
     solution: http://web.mit.edu/puzzle/www/2013/coinheist.com/oceans_11/this_page_intentionally_left_blank/answer/index.html

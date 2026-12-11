@@ -2,6 +2,7 @@
 hunt: MITMH
 metas:
   - year: 2017
+    title: The Fighter
     feeders:
       - BOBBY HENDRICKS
       - COULD HAVE BEEN
@@ -19,10 +20,10 @@ metas:
     tags:
       - syntactic
       - letter pattern
-    note: The round title is The Fighter.
     puzzle: http://web.mit.edu/puzzle/www/2017/round/fighter.html
     solution: http://web.mit.edu/puzzle/www/2017/solution/fighter.html
   - year: 2017
+    title: The Wizard
     feeders:
       - REPRESS MEMORIES
       - SEND FLYING
@@ -39,10 +40,10 @@ metas:
       - OWL FAMILIAR
     tags:
       - semantic
-    note: The round title is The Wizard.
     puzzle: http://web.mit.edu/puzzle/www/2017/round/wizard.html
     solution: http://web.mit.edu/puzzle/www/2017/solution/wizard.html
   - year: 2017
+    title: The Economist
     feeders:
       - DIAMOND
       - CONDOR
@@ -56,10 +57,10 @@ metas:
       - ARCADE GAME INCOME
     tags:
       - semantic
-    note: The round title is The Economist.
     puzzle: http://web.mit.edu/puzzle/www/2017/round/economist.html
     solution: http://web.mit.edu/puzzle/www/2017/solution/economist.html
   - year: 2017
+    title: The Chemist
     feeders:
       - CROC
       - CONE
@@ -75,7 +76,6 @@ metas:
     tags:
       - syntactic
       - periodic table
-    note: The round title is The Chemist.
     puzzle: http://web.mit.edu/puzzle/www/2017/round/chemist.html
     solution: http://web.mit.edu/puzzle/www/2017/solution/chemist.html
   - year: 2017
