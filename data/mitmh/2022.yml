@@ -2,6 +2,7 @@
 hunt: MITMH
 metas:
   - year: 2022
+    title: The Case of the Missing Component
     feeders:
       - ALAMOGORDO
       - BIBLIOKLEPT
@@ -26,6 +27,7 @@ metas:
     puzzle: https://puzzles.mit.edu/2022/puzzle/the-case-of-the-missing-component/
     solution: https://puzzles.mit.edu/2022/puzzle/the-case-of-the-missing-component/solution/
   - year: 2022
+    title: Reference Desk
     feeders:
       - STAND TALL
       - BROADWAY

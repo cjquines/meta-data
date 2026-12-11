@@ -2,6 +2,7 @@
 hunt: MITMH
 metas:
   - year: 2004
+    title: Altar
     feeders:
       - PELES TEARS
       - NAINSOOK
@@ -27,6 +28,7 @@ metas:
     puzzle: http://web.mit.edu/puzzle/www/2004/aztec/Bj4/
     solution: http://web.mit.edu/puzzle/www/2004/aztec/Bj4/answer.html
   - year: 2004
+    title: Metals
     feeders:
       - SPOON
       - SURFER

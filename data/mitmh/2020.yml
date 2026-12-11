@@ -2,6 +2,7 @@
 hunt: MITMH
 metas:
   - year: 2020
+    title: Storybook Pals
     feeders:
       - ALEUROMANCY
       - ALL FOR ONE
@@ -16,10 +17,11 @@ metas:
     tags:
       - syntactic
       - grid
-    flavor: The children are quite cross at the shoddy condition of the Storybook Forest's animatronics. What would improve them?
+    flavor: The children are quite cross at the shoddy condition of the Storybook Forest’s animatronics. What would improve them?
     puzzle: https://www.mit.edu/~puzzle/2020/puzzle/storybook_pals/
     solution: https://www.mit.edu/~puzzle/2020/puzzle/storybook_pals/solution/
   - year: 2020
+    title: Carousel
     feeders:
       - AMERICAN LEAGUER
       - BOLD STROKE
@@ -38,10 +40,11 @@ metas:
     tags:
       - syntactic
       - overlapping
-    flavor: People can't seem to get on the carousel horses! What's the problem?
+    flavor: People can’t seem to get on the carousel horses! What’s the problem?
     puzzle: https://www.mit.edu/~puzzle/2020/puzzle/carousel/
     solution: https://www.mit.edu/~puzzle/2020/puzzle/carousel/solution/
   - year: 2020
+    title: The Castle
     feeders:
       - CRISPIN LIPSCOMB
       - FIREBALL ROBERTS
@@ -53,10 +56,11 @@ metas:
       - OILMEN
     tags:
       - syntactic
-    flavor: Penny Park's castle has an ostentatious, stately, capitalist facade. The flagstones initially look historic, but investigations have yet to pan out—who will handle it from here?
+    flavor: Penny Park’s castle has an ostentatious, stately, capitalist facade. The flagstones initially look historic, but investigations have yet to pan out—who will handle it from here?
     puzzle: https://www.mit.edu/~puzzle/2020/puzzle/castle/
     solution: https://www.mit.edu/~puzzle/2020/puzzle/castle/solution/
   - year: 2020
+    title: Zeus
     feeders:
       - ANGST
       - BEERS
@@ -67,10 +71,11 @@ metas:
       - ANGER'S RETURNING
     tags:
       - syntactic
-    flavor: In 1988, two centurions unleashed their animal fury to save Zeus's daughter, but they have mostly reverted back by now... or have they?
+    flavor: In 1988, two centurions unleashed their animal fury to save Zeus's daughter, but they have mostly reverted back by now… or have they?
     puzzle: https://www.mit.edu/~puzzle/2020/puzzle/zeus/
     solution: https://www.mit.edu/~puzzle/2020/puzzle/zeus/solution/
   - year: 2020
+    title: Jack
     feeders:
       - FEET
       - FIRE
@@ -84,6 +89,7 @@ metas:
     puzzle: https://www.mit.edu/~puzzle/2020/puzzle/jack/
     solution: https://www.mit.edu/~puzzle/2020/puzzle/jack/solution/
   - year: 2020
+    title: Sam
     feeders:
       - ACM
       - CHAIN
@@ -98,6 +104,7 @@ metas:
     puzzle: https://www.mit.edu/~puzzle/2020/puzzle/sam/
     solution: https://www.mit.edu/~puzzle/2020/puzzle/sam/solution/
   - year: 2020
+    title: Safari Adventure
     feeders:
       - BURNT
       - FEET
@@ -118,6 +125,7 @@ metas:
     puzzle: https://www.mit.edu/~puzzle/2020/puzzle/safari_adventure/
     solution: https://www.mit.edu/~puzzle/2020/puzzle/safari_adventure/solution/
   - year: 2020
+    title: The Swimming Hole
     feeders:
       - DNA
       - HEAP

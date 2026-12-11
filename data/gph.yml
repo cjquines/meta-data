@@ -2,6 +2,7 @@
 hunt: GPH
 metas:
   - year: 2017
+    title: Conference 3
     feeders:
       - VICTORY CELEBRATION
       - THE HITCHHIKER'S GUIDE TO THE GALAXY
@@ -153,6 +154,7 @@ metas:
     puzzle: https://2022.galacticpuzzlehunt.com/puzzle/shared-samples
     solution: https://2022.galacticpuzzlehunt.com/solution/shared-samples
   - year: 2024
+    title: Extremely Meta Puzzle
     feeders:
       - ANSWER
       - DOUBLESPEAK
@@ -192,6 +194,7 @@ metas:
     puzzle: https://2024.galacticpuzzlehunt.com/puzzle/2_2_metapuzzle
     solution: https://2024.galacticpuzzlehunt.com/solution/2_2_metapuzzle
   - year: 2024
+    title: Sixteen Words
     feeders:
       - BANE
       - BIND

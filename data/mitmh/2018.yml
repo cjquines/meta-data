@@ -2,6 +2,7 @@
 hunt: MITMH
 metas:
   - year: 2018
+    title: Disgust
     feeders:
       - BONE GRAFT
       - EXCEPT
@@ -24,6 +25,7 @@ metas:
     puzzle: http://web.mit.edu/puzzle/www/2018/full/puzzle/disgust.html
     solution: http://web.mit.edu/puzzle/www/2018/full/solution/disgust.html
   - year: 2018
+    title: Blue Sun 6V4-178-B31 Trace Compression Block
     feeders:
       - INITIAL THREAT
       - AUSTERE TYPEFACE
@@ -34,7 +36,7 @@ metas:
     tags:
       - semantic
     flavor: |
-      Serenity is powered (energized) by twin 6V4-178-B31 trace compression blocks. One side or the other always acts up, but it's usually (typically) in a minor way so we just say (assert) they have character.
+      Serenity is powered (energized) by twin 6V4-178-B31 trace compression blocks. One side or the other always acts up, but it’s usually (typically) in a minor way so we just say (assert) they have character.
       What does the crew of Serenity need?
     puzzle: http://web.mit.edu/puzzle/www/2018/full/puzzle/blue_sun_6v4_178_b31_trace_compression_block.html
     solution: http://web.mit.edu/puzzle/www/2018/full/solution/blue_sun_6v4_178_b31_trace_compression_block.html

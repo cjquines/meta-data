@@ -2,6 +2,7 @@
 hunt: MITMH
 metas:
   - year: 2024
+    title: Judges of the Underworld
     feeders:
       - CUTLERY
       - GRAHAM CRACKER
@@ -24,6 +25,7 @@ metas:
     puzzle: https://puzzles.mit.edu/2024/mythstoryhunt.world/puzzles/judges-of-the-underworld
     solution: https://puzzles.mit.edu/2024/mythstoryhunt.world/solutions/judges-of-the-underworld
   - year: 2024
+    title: Scylla and Charybdis
     feeders:
       - A CRYSTAL AGE
       - CARLTON FISK
@@ -45,6 +47,7 @@ metas:
     puzzle: https://puzzles.mit.edu/2024/mythstoryhunt.world/puzzles/scylla-and-charybdis
     solution: https://puzzles.mit.edu/2024/mythstoryhunt.world/solutions/scylla-and-charybdis
   - year: 2024
+    title: The Shala of Thermopylae
     feeders:
       - CHRIS WEDGE
       - DEMOPOLIS CHALK
@@ -71,6 +74,7 @@ metas:
     puzzle: https://puzzles.mit.edu/2024/mythstoryhunt.world/puzzles/the-shala-of-thermopylae
     solution: https://puzzles.mit.edu/2024/mythstoryhunt.world/solutions/the-shala-of-thermopylae
   - year: 2024
+    title: Shade of Wealth
     feeders:
       - MERMAN
       - NAGARA

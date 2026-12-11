@@ -79,6 +79,7 @@ metas:
     puzzle: http://web.mit.edu/puzzle/www/2017/round/chemist.html
     solution: http://web.mit.edu/puzzle/www/2017/solution/chemist.html
   - year: 2017
+    title: The Broken Bridge
     feeders:
       - ABLATIVE
       - ASA BUTTERFIELD
@@ -106,6 +107,7 @@ metas:
     puzzle: http://web.mit.edu/puzzle/www/2017/round/bridge.html
     solution: http://web.mit.edu/puzzle/www/2017/solution/bridge.html
   - year: 2017
+    title: The Crafty Criminal
     feeders:
       - ANGKOR WAT
       - KHAGAN BEK
@@ -124,7 +126,7 @@ metas:
       - phrases
     flavor: |
       As you arrive in this large and bustling city, you encounter many recent victims of pickpockets. The local cutpurses seem efficient and organized, and after a few well-placed threats, you manage to extract the location of their employer. But confronting him is easier said than done, as the winding network of city streets is difficult to navigate.
-      As night falls, the city becomes even more confusing; in the moonlight, everything looks black and white. You'll really need an experienced guide if you want to find your way around.
+      As night falls, the city becomes even more confusing; in the moonlight, everything looks black and white. You’ll really need an experienced guide if you want to find your way around.
       Who can help you locate the criminal mastermind?
     puzzle: http://web.mit.edu/puzzle/www/2017/round/criminal.html
     solution: http://web.mit.edu/puzzle/www/2017/solution/criminal.html

@@ -2,6 +2,7 @@
 hunt: MITMH
 metas:
   - year: 2016
+    title: Obedience Training
     feeders:
       - AGFA
       - I FIB
@@ -17,6 +18,7 @@ metas:
     puzzle: http://web.mit.edu/puzzle/www/2016/puzzle/obedience_training/
     solution: http://web.mit.edu/puzzle/www/2016/puzzle/obedience_training/solution/
   - year: 2016
+    title: Opus
     feeders:
       - ABBOT HALL ART GALLERY
       - ADVANCE PERSON

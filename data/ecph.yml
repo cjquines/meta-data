@@ -94,6 +94,7 @@ metas:
     puzzle: https://2022.ecph.site/puzzle/puzzleboxes.html
     solution: https://2022.ecph.site/solution/puzzleboxes.html
   - year: 2022
+    title: Puzzle Boxes
     feeders:
       - DUNG BEETLE
       - EARMUFFS
@@ -115,10 +116,12 @@ metas:
       - TRANSFIGURATIONS
     tags:
       - syntactic
-    note: The first eight feeders form a set of answers; the other eight feeders form another set of answers. The puzzle has a Christmas theme.
+    flavor: Puzzle Santa has left a bunch of Puzzle Boxes under your Puzzle Christmas tree!
+    note: The first eight feeders form a set of answers; the other eight feeders form another set of answers.
     puzzle: https://2022.ecph.site/puzzle/puzzleboxes.html
     solution: https://2022.ecph.site/solution/puzzleboxes.html
   - year: 2022
+    title: Back to School
     feeders:
       - BABIES
       - BANKS

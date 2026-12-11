@@ -38,6 +38,7 @@ metas:
     puzzle: https://www.sgpuzzlehunt.com/2016/puzzles/r2intro.pdf
     solution: https://www.sgpuzzlehunt.com/2016/solutions/r2meta-sol.pdf
   - year: 2017
+    title: Evidence Meta
     feeders:
       - HARMONY
       - MISUNDERSTOOD
@@ -51,6 +52,7 @@ metas:
     tags:
       - syntactic
       - substring
+    flavor: Using the answers from the Evidence puzzles you have solved, you should be able to help me to deduce the murder weapon used.
     puzzle: https://www.sgpuzzlehunt.com/2017/puzzles/r1meta.pdf
     solution: https://www.sgpuzzlehunt.com/2017/solutions/r1meta-sol.pdf
   - year: 2017
@@ -70,6 +72,7 @@ metas:
     puzzle: https://www.sgpuzzlehunt.com/2017/puzzles/r1p6.pdf
     solution: https://www.sgpuzzlehunt.com/2017/solutions/r1p6-sol.pdf
   - year: 2025
+    title: Sonic Tank
     feeders:
       - CUP
       - FORMAL

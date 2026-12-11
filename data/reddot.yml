@@ -2,6 +2,7 @@
 hunt: REDDOT
 metas:
   - year: 2017
+    title: Talent Contest
     feeders:
       - APPLE
       - EINKORN
@@ -19,10 +20,13 @@ metas:
       - TRIBUTE
     tags:
       - semantic
-    flavor: As you complete the stations, you size up your competitors -- many of whom are having discussions with their mentors -- and hope that luck will always be in your favour. But what can you offer to win the judges' approval?
+    flavor: |
+      As you complete the stations, you size up your competitors -- many of whom are having discussions with their mentors -- and hope that luck will always be in your favour.
+      But what can you offer to win the judges' approval?
     puzzle: https://reddothunt.sg/2017/puzzle/talent-contest
     solution: https://reddothunt.sg/2017/solution/talent-contest
   - year: 2018
+    title: Failed Lab Experiment
     feeders:
       - BRONCO
       - ENGINATOR
@@ -38,6 +42,8 @@ metas:
     tags:
       - syntactic
       - periodic table
-    flavor: To your dismay, you were unable to recreate the serum with the ingredients you gathered. You suspect that the ingredients have been contaminated with an unknown impurity. What is the impurity?
+    flavor: |
+      To your dismay, you were unable to recreate the serum with the ingredients you gathered. You suspect that the ingredients have been contaminated with an unknown impurity.
+      What is the impurity?
     puzzle: https://reddothunt.sg/2018/puzzle/failed-lab-experiment
     solution: https://reddothunt.sg/2018/solution/failed-lab-experiment

@@ -2,6 +2,7 @@
 hunt: MITMH
 metas:
   - year: 2021
+    title: New House
     feeders:
       - COSMOPOLITAN
       - FUEGO
@@ -112,6 +113,19 @@ metas:
       - WEEDS
     answer:
       - VACATION
+    tags:
+      - syntactic
+    puzzle: https://puzzles.mit.edu/2021/puzzle/pcluers/
+    solution: https://puzzles.mit.edu/2021/puzzle/pcluers/solution/
+  - year: 2021
+    feeders:
+      - TESTED
+      - DEADLOCKS
+      - SHINS
+      - FEET
+      - DOG-EARS
+    answer:
+      - BARELY
     tags:
       - syntactic
     puzzle: https://puzzles.mit.edu/2021/puzzle/pcluers/

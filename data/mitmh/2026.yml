@@ -25,6 +25,7 @@ metas:
     puzzle: https://puzzles.mit.edu/2026/hunt/puzzles/name_that_tune/
     solution: https://puzzles.mit.edu/2026/hunt/puzzles/name_that_tune/solution/
   - year: 2026
+    title: Mixed Messaging
     feeders:
       - ABS
       - ANSWERS

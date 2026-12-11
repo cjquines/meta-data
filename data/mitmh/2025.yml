@@ -20,6 +20,7 @@ metas:
     puzzle: https://puzzles.mit.edu/2025/hunt/puzzles/the_boardwalk
     solution: https://puzzles.mit.edu/2025/hunt/puzzles/the_boardwalk/solution
   - year: 2025
+    title: The Jewelry Store
     feeders:
       - CHIFFONIER
       - CREME CARAMEL
@@ -39,6 +40,7 @@ metas:
     puzzle: https://puzzles.mit.edu/2025/hunt/puzzles/the_jewelry_store
     solution: https://puzzles.mit.edu/2025/hunt/puzzles/the_jewelry_store/solution
   - year: 2025
+    title: The Art Gallery
     feeders:
       - BATH BRICK
       - BIRD ORCHID

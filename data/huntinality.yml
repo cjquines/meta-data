@@ -2,6 +2,7 @@
 hunt: Huntinality
 metas:
   - year: 2022
+    title: Huntinality 2.0.0.0.0.0.0
     feeders:
       - IRIS
       - ME
@@ -16,6 +17,7 @@ metas:
     puzzle: https://2022.huntinality.com/puzzles/huntinality_2_0_0_0_0_0_0
     solution: https://2022.huntinality.com/solutions/huntinality_2_0_0_0_0_0_0
   - year: 2023
+    title: Black or White
     feeders:
       - ATTIC
       - CLICK
@@ -146,7 +148,7 @@ metas:
     tags:
       - syntactic
       - substring
-    flavor: Gonna get my protein.
+    flavor: Gotta get my protein.
     puzzle: https://www.huntinality.com/puzzles/how_many_reps
     solution: https://www.huntinality.com/solutions/how_many_reps
   - year: 2023

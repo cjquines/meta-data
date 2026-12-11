@@ -2,6 +2,7 @@
 hunt: MITMH
 metas:
   - year: 2010
+    title: "1983"
     feeders:
       - REDEPLOYED
       - STRIP
@@ -21,6 +22,7 @@ metas:
     puzzle: http://web.mit.edu/puzzle/www/2010/puzzles/1983/
     solution: http://web.mit.edu/puzzle/www/2010/puzzles/1983/solution.html
   - year: 2010
+    title: "1952"
     feeders:
       - JOCK
       - DOGES
@@ -44,6 +46,7 @@ metas:
     puzzle: http://web.mit.edu/puzzle/www/2010/puzzles/1952/
     solution: http://web.mit.edu/puzzle/www/2010/puzzles/1952/solution.html
   - year: 2010
+    title: "1871"
     feeders:
       - BROTHER JUNIPER
       - CRAYFISH CREEK
@@ -65,6 +68,7 @@ metas:
     puzzle: http://web.mit.edu/puzzle/www/2010/puzzles/1871/
     solution: http://web.mit.edu/puzzle/www/2010/puzzles/1871/solution.html
   - year: 2010
+    title: "1903"
     feeders:
       - AISLES
       - ANOTHER DAY
@@ -85,6 +89,7 @@ metas:
     puzzle: http://web.mit.edu/puzzle/www/2010/puzzles/1903/
     solution: http://web.mit.edu/puzzle/www/2010/puzzles/1903/solution.html
   - year: 2010
+    title: "1804"
     feeders:
       - BISMARCK
       - HUNDREDTH
@@ -103,6 +108,7 @@ metas:
     puzzle: http://web.mit.edu/puzzle/www/2010/puzzles/1804/
     solution: http://web.mit.edu/puzzle/www/2010/puzzles/1804/solution.html
   - year: 2010
+    title: "1752"
     feeders:
       - AXIS
       - FINISH LINE

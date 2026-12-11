@@ -2,6 +2,7 @@
 hunt: MITMH
 metas:
   - year: 2012
+    title: A Circus Line
     feeders:
       - BOOKWORM
       - COCOON
@@ -21,6 +22,7 @@ metas:
     puzzle: http://web.mit.edu/puzzle/www/2012/puzzles/a_circus_line/
     solution: http://web.mit.edu/puzzle/www/2012/puzzles/a_circus_line/solution/
   - year: 2012
+    title: Okla-Holmes-a!
     feeders:
       - CARPAL
       - THE SOUTH
@@ -61,6 +63,7 @@ metas:
     puzzle: http://web.mit.edu/puzzle/www/2012/puzzles/into_the_woodstock/
     solution: http://web.mit.edu/puzzle/www/2012/puzzles/into_the_woodstock/solution/
   - year: 2012
+    title: Mayan Fair Lady
     feeders:
       - BATED BREATH
       - DRUNK TANK
@@ -100,6 +103,7 @@ metas:
     puzzle: http://web.mit.edu/puzzle/www/2012/puzzles/phantom_of_the_operator/
     solution: http://web.mit.edu/puzzle/www/2012/puzzles/phantom_of_the_operator/solution/
   - year: 2012
+    title: Ogre of La Mancha
     feeders:
       - ADOBO
       - COLON

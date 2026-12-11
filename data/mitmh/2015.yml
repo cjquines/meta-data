@@ -2,6 +2,7 @@
 hunt: MITMH
 metas:
   - year: 2015
+    title: Chemistry Lab Meta
     feeders:
       - FLOOR MAT
       - DEWDROP
@@ -16,9 +17,11 @@ metas:
     tags:
       - syntactic
       - phonetic
+    flavor: Once you have devised an upgrade for your submarine, call it in.
     puzzle: http://web.mit.edu/puzzle/www/2015/puzzle/chemistry_lab_meta/
     solution: http://web.mit.edu/puzzle/www/2015/puzzle/chemistry_lab_meta/solution/
   - year: 2015
+    title: Pod of Dolphins Meta
     feeders:
       - CITYGATES
       - IMPULSIVE
@@ -35,9 +38,11 @@ metas:
       - syntactic
       - letter pattern
       - grid
+    flavor: Once you have explored enough to develop a new upgrade for your submarine, call it in.
     puzzle: http://web.mit.edu/puzzle/www/2015/puzzle/pod_of_dolphins_meta/
     solution: http://web.mit.edu/puzzle/www/2015/puzzle/pod_of_dolphins_meta/solution/
   - year: 2015
+    title: Graveyard Meta
     feeders:
       - SUMMER
       - KERFUFFLE
@@ -51,6 +56,7 @@ metas:
     tags:
       - syntactic
       - phonetic
+    flavor: Once you have explored enough to develop a new upgrade for your submarine, call it in.
     puzzle: http://web.mit.edu/puzzle/www/2015/puzzle/graveyard_meta/
     solution: http://web.mit.edu/puzzle/www/2015/puzzle/graveyard_meta/solution/
   - year: 2015
@@ -158,6 +164,22 @@ metas:
     tags:
       - syntactic
       - letter change
+    puzzle: http://web.mit.edu/puzzle/www/2015/puzzle/finsey_gillhone/
+    solution: http://web.mit.edu/puzzle/www/2015/puzzle/finsey_gillhone/solution/
+  - year: 2015
+    feeders:
+      - Q
+      - DIRTY LOOSE FLOOR TILE
+      - LORD OF THE FLIES NOVEL
+      - Q
+      - LEAF FROM AN APPLE TREE
+      - HALF EATEN BOWL OF CHEX
+      - TARANTULA
+      - FAMILY FEUD GAME
+    answer:
+      - ASSASSIN
+    tags:
+      - syntactic
     puzzle: http://web.mit.edu/puzzle/www/2015/puzzle/finsey_gillhone/
     solution: http://web.mit.edu/puzzle/www/2015/puzzle/finsey_gillhone/solution/
   - year: 2015

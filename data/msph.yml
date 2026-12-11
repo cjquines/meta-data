@@ -2,6 +2,7 @@
 hunt: MSPH
 metas:
   - year: 2023
+    title: Music Meta
     feeders:
       - BRUT IMPERIAL
       - CHOKE KNOBS

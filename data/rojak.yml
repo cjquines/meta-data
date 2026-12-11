@@ -2,6 +2,7 @@
 hunt: Rojak
 metas:
   - year: 2021
+    title: Fairground
     feeders:
       - ACAI LUNCH
       - DANCING HORSES
@@ -20,6 +21,7 @@ metas:
     puzzle: https://2021.puzzlerojak.org/puzzle/meta1
     solution: https://2021.puzzlerojak.org/solution/meta1
   - year: 2021
+    title: In Town
     feeders:
       - UNENDING STRUGGLE
       - VILLAGE OFFICER
@@ -38,6 +40,7 @@ metas:
     puzzle: https://2021.puzzlerojak.org/puzzle/meta2
     solution: https://2021.puzzlerojak.org/solution/meta2
   - year: 2021
+    title: On the Beach
     feeders:
       - BAZAAR DILEMMA
       - FLIPPROOF
@@ -57,6 +60,7 @@ metas:
     puzzle: https://2021.puzzlerojak.org/puzzle/meta3
     solution: https://2021.puzzlerojak.org/solution/meta3
   - year: 2024
+    title: Where's Waldo Now
     feeders:
       - AHEAD
       - CLASH
@@ -80,6 +84,7 @@ metas:
     puzzle: https://www.puzzlerojak.org/puzzle/intro_round.html
     solution: https://www.puzzlerojak.org/solution/intro_round.html
   - year: 2024
+    title: Communiter
     feeders:
       - MARIO
       - GOOFUS

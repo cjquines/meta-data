@@ -2,6 +2,7 @@
 hunt: CMU
 metas:
   - year: Spring 2023
+    title: The Harvest
     feeders:
       - TWIRL
       - TWIRL
@@ -16,6 +17,7 @@ metas:
     puzzle: https://puzzlehunt.club.cc.cmu.edu/puzzle/22009/view/
     solution: https://puzzlehunt.club.cc.cmu.edu/puzzle/22009/solution/
   - year: Spring 2025
+    title: The Soup of Tomorrow
     feeders:
       - BEST ACTRESS
       - FINALLY SUCCEEDS

@@ -2,6 +2,7 @@
 hunt: Pint
 metas:
   - year: February 2011
+    title: A First Date
     feeders:
       - CRANBERRY
       - ORANGE
@@ -15,6 +16,7 @@ metas:
     puzzle: https://puzzledpint.org/archive-files/5412/9883/6533/meta_puzzle.pdf
     solution: https://puzzledpint.org/archive-files/2812/9883/6534/meta_solution.pdf
   - year: November 2011
+    title: Campaign Slogans
     feeders:
       - REAL PLANS FOR REAL PEOPLE
       - BLAINE, BLAINE, JAMES G. BLAINE, THE CONTINENTAL LIAR FROM THE STATE OF MAINE
@@ -33,6 +35,7 @@ metas:
     puzzle: https://puzzledpint.org/archive-files/5213/2908/0824/slogans_2.pdf
     solution: https://puzzledpint.org/archive-files/4313/2908/0823/slogans_solution2.pdf
   - year: March 2013
+    title: Final Jeopardy!
     feeders:
       - AFTER THIS
       - ARE NAMED
@@ -45,6 +48,7 @@ metas:
     puzzle: https://puzzledpint.org/archive-files/5613/6375/6576/final-answer_sheet.pdf
     solution: https://puzzledpint.org/archive-files/1714/8384/8595/201303-meta-solution.pdf
   - year: October 2013
+    title: The Mystery of the Set List
     feeders:
       - CAT'S IN THE OUTFIELD
       - COME AT EILEEN
@@ -70,6 +74,7 @@ metas:
     puzzle: https://puzzledpint.org/archive-files/4013/8181/3332/Set_List.pdf
     solution: https://puzzledpint.org/archive-files/1113/8181/1750/Set_List_-_Solution.txt
   - year: July 2014
+    title: King Arthur
     feeders:
       - A SONG
       - STUNT RIDER
@@ -83,6 +88,7 @@ metas:
     puzzle: https://puzzledpint.org/archive-files/4414/0496/3896/AnswerSheet_Arthur_final.pdf
     solution: https://puzzledpint.org/archive-files/8014/0496/3951/Arthur-solution.pdf
   - year: December 2015
+    title: Selecting the Slogan
     feeders:
       - TESTED BY DUMMIES, DRIVEN BY THE INTELLIGENT
       - BAD NEWS FOR TOOTH FAIRIES
@@ -108,6 +114,7 @@ metas:
     puzzle: https://puzzledpint.org/archive-files/1514/4988/0075/ca_new_slogan-draft5a.pdf
     solution: https://puzzledpint.org/archive-files/7914/4988/0078/ca_new_slogan-solution.pdf
   - year: July 2016
+    title: Our Purpose
     feeders:
       - AFFAIR
       - JUST ME
@@ -121,6 +128,7 @@ metas:
     puzzle: https://puzzledpint.org/archive-files/4414/6992/4750/3_July2016_Answer_Sheet.pdf
     solution: https://puzzledpint.org/archive-files/6314/6992/4762/Meta_Solution.pdf
   - year: January 2022
+    title: The Avatar Cycle
     feeders:
       - ALBACORE
       - NEPHEW

@@ -2,6 +2,7 @@
 hunt: MITMH
 metas:
   - year: 2005
+    title: Blue
     feeders:
       - BIG COTTONWOOD
       - SPIRIT WRITING
@@ -21,6 +22,7 @@ metas:
     puzzle: http://web.mit.edu/puzzle/www/2005/setec/
     solution: http://web.mit.edu/puzzle/www/2005/setec/metasolutions/neighborhood-3-solution.html
   - year: 2005
+    title: Orange
     feeders:
       - ADMAN
       - RIME
@@ -39,6 +41,7 @@ metas:
     puzzle: http://web.mit.edu/puzzle/www/2005/setec/
     solution: http://web.mit.edu/puzzle/www/2005/setec/metasolutions/neighborhood-6-solution.html
   - year: 2005
+    title: Purple
     feeders:
       - CHICAGO
       - DARLING
@@ -59,6 +62,7 @@ metas:
     puzzle: http://web.mit.edu/puzzle/www/2005/setec/
     solution: http://web.mit.edu/puzzle/www/2005/setec/metasolutions/neighborhood-5-solution.html
   - year: 2005
+    title: Red
     feeders:
       - EDDIE OJEDA
       - DOUG INGLE

@@ -1,5 +1,6 @@
 [
   {
+    "title": "Wayward Holiday Cards",
     "feeders": [
       "ACTRESS",
       "BALANCE",
@@ -81,6 +82,7 @@
     }
   },
   {
+    "title": "Anthropology of Computers",
     "feeders": [
       "AIRBUS",
       "BANANAS FOSTER",
@@ -165,6 +167,7 @@
     }
   },
   {
+    "title": "The Harvest",
     "feeders": [
       "TWIRL",
       "TWIRL",
@@ -187,6 +190,7 @@
     }
   },
   {
+    "title": "The Soup of Tomorrow",
     "feeders": [
       "BEST ACTRESS",
       "FINALLY SUCCEEDS",
@@ -344,6 +348,7 @@
     }
   },
   {
+    "title": "Puzzle Boxes",
     "feeders": [
       "DUNG BEETLE",
       "EARMUFFS",
@@ -368,7 +373,8 @@
     "tags": [
       "syntactic"
     ],
-    "note": "The first eight feeders form a set of answers; the other eight feeders form another set of answers. The puzzle has a Christmas theme.",
+    "flavor": "Puzzle Santa has left a bunch of Puzzle Boxes under your Puzzle Christmas tree!",
+    "note": "The first eight feeders form a set of answers; the other eight feeders form another set of answers.",
     "source": {
       "hunt": "ECPH",
       "year": 2022,
@@ -377,6 +383,7 @@
     }
   },
   {
+    "title": "Back to School",
     "feeders": [
       "BABIES",
       "BANKS",
@@ -487,6 +494,7 @@
     }
   },
   {
+    "title": "Conference 3",
     "feeders": [
       "VICTORY CELEBRATION",
       "THE HITCHHIKER'S GUIDE TO THE GALAXY",
@@ -691,6 +699,7 @@
     }
   },
   {
+    "title": "Extremely Meta Puzzle",
     "feeders": [
       "ANSWER",
       "DOUBLESPEAK",
@@ -754,6 +763,7 @@
     }
   },
   {
+    "title": "Sixteen Words",
     "feeders": [
       "BANE",
       "BIND",
@@ -885,6 +895,7 @@
     }
   },
   {
+    "title": "The Ritual",
     "feeders": [
       "SABRE OF IVORY",
       "KEYS OF BRONZE",
@@ -993,6 +1004,7 @@
     }
   },
   {
+    "title": "Huntinality 2.0.0.0.0.0.0",
     "feeders": [
       "IRIS",
       "ME",
@@ -1015,6 +1027,7 @@
     }
   },
   {
+    "title": "Black or White",
     "feeders": [
       "ATTIC",
       "CLICK",
@@ -1196,7 +1209,7 @@
       "syntactic",
       "substring"
     ],
-    "flavor": "Gonna get my protein.",
+    "flavor": "Gotta get my protein.",
     "source": {
       "hunt": "Huntinality",
       "year": 2023,
@@ -1342,7 +1355,7 @@
   },
   {
     "feeders": [
-      "ASTROPHYISCAL",
+      "ASTROPHYSICAL",
       "BRINKSMANSHIP",
       "DAUGHTER OF EVE",
       "FOREMENTIONED",
@@ -1372,6 +1385,7 @@
     }
   },
   {
+    "title": "Doubletree",
     "feeders": [
       "JABBERWOCK",
       "POMPEII",
@@ -1388,6 +1402,7 @@
       "syntactic",
       "letter pattern"
     ],
+    "flavor": "Get your paperwork in order.",
     "source": {
       "hunt": "MITMH",
       "year": 2002,
@@ -1396,6 +1411,7 @@
     }
   },
   {
+    "title": "MGM Grand",
     "feeders": [
       "APPLE DUMPLING",
       "PAYDAY",
@@ -1412,6 +1428,7 @@
       "syntactic",
       "letter pattern"
     ],
+    "flavor": "It's all a mirage...",
     "source": {
       "hunt": "MITMH",
       "year": 2002,
@@ -1420,6 +1437,7 @@
     }
   },
   {
+    "title": "Motel 6",
     "feeders": [
       "ALIOTH",
       "DENALI",
@@ -1435,6 +1453,7 @@
       "syntactic",
       "chain"
     ],
+    "flavor": "This puzzle intentionally left blank.",
     "source": {
       "hunt": "MITMH",
       "year": 2002,
@@ -1443,6 +1462,7 @@
     }
   },
   {
+    "title": "Hotel@MIT",
     "feeders": [
       "MIKE MULLIGAN",
       "STRAIN DIAGRAM",
@@ -1459,6 +1479,7 @@
       "syntactic",
       "substring"
     ],
+    "flavor": "\"Attention Sta-- Shaw's customers: The store will be closing in ten minutes.\"",
     "source": {
       "hunt": "MITMH",
       "year": 2002,
@@ -1467,6 +1488,7 @@
     }
   },
   {
+    "title": "Caesar's Palace",
     "feeders": [
       "HAWAIIAN",
       "WRIGHT BROTHERS",
@@ -1483,6 +1505,7 @@
       "syntactic",
       "roman numerals"
     ],
+    "flavor": "\"Boy, when you die at the palace, you really die at the palace!\"",
     "source": {
       "hunt": "MITMH",
       "year": 2002,
@@ -1507,6 +1530,7 @@
       "syntactic",
       "phonetic"
     ],
+    "flavor": "Today (Friday) the boss came into work to do what he always does at work. Whatever that is--you realize you're not entirely positive what it is he did here. On his desk, though, there's a small stack of...how very odd. Are these puzzles?",
     "source": {
       "hunt": "MITMH",
       "year": 2003,
@@ -1535,7 +1559,7 @@
       "semantic",
       "phrases"
     ],
-    "flavor": "Wednesday the boss went to church.\nWhen you come through the doors of Holy Trinity, a middle-aged priest at the other end of the nave sees you and strides down the center aisle to greet you. \"Good afternoon,\" he says warmly. \"I'm Msgr. Thurman--like the actress in Pulp Fiction,\" he explains. \"Can I help you?\"\nYou explain your investigation, and his face falls; he leads you into his office. He sets aside a book about the first Pope Gregory (\"Reading about the chants,\" he explains) and takes a seat behind his desk, looking saddened by the news.\n\"I'll miss him greatly,\" he tells you. \"I remember when he first came here to ask how he could help. Dame Fortune must have smiled on us; he's been a pillar of the community every since. Wednesday, in fact, he came to drop off some papers. Did you want to look through them?\"\n",
+    "flavor": "Wednesday the boss went to church.\nWhen you come through the doors of Holy Trinity, a middle-aged priest at the other end of the nave sees you and strides down the center aisle to greet you. \"Good afternoon,\" he says warmly. \"I'm Msgr. Thurman--like the actress in Pulp Fiction,\" he explains. \"Can I help you?\"\nYou explain your investigation, and his face falls; he leads you into his office. He sets aside a book about the first Pope Gregory (\"Reading about the chants,\" he explains) and takes a seat behind his desk, looking saddened by the news.\n\"I'll miss him greatly,\" he tells you. \"I remember when he first came here to ask how he could help. Dame Fortune must have smiled on us; he's been a pillar of the community ever since. Wednesday, in fact, he came to drop off some papers. Did you want to look through them?\"\n",
     "source": {
       "hunt": "MITMH",
       "year": 2003,
@@ -1544,6 +1568,7 @@
     }
   },
   {
+    "title": "Altar",
     "feeders": [
       "PELES TEARS",
       "NAINSOOK",
@@ -1577,6 +1602,7 @@
     }
   },
   {
+    "title": "Metals",
     "feeders": [
       "SPOON",
       "SURFER",
@@ -1602,6 +1628,7 @@
     }
   },
   {
+    "title": "Blue",
     "feeders": [
       "BIG COTTONWOOD",
       "SPIRIT WRITING",
@@ -1629,6 +1656,7 @@
     }
   },
   {
+    "title": "Orange",
     "feeders": [
       "ADMAN",
       "RIME",
@@ -1655,6 +1683,7 @@
     }
   },
   {
+    "title": "Purple",
     "feeders": [
       "CHICAGO",
       "DARLING",
@@ -1683,6 +1712,7 @@
     }
   },
   {
+    "title": "Red",
     "feeders": [
       "EDDIE OJEDA",
       "DOUG INGLE",
@@ -1710,13 +1740,14 @@
     }
   },
   {
+    "title": "Boston",
     "feeders": [
       "CLEVELAND",
       "MICROBREWER",
       "PETITE",
-      "POSSESSIVELY",
       "POTATOES",
       "RADAR",
+      "REASSESSMENT",
       "RESERVE",
       "SYNONYMOUS",
       "WILDLIFE PARKS"
@@ -1736,6 +1767,7 @@
     }
   },
   {
+    "title": "Cambridge",
     "feeders": [
       "EXCLAMATION POINT",
       "GUNSHOT",
@@ -1760,6 +1792,7 @@
     }
   },
   {
+    "title": "Washington",
     "feeders": [
       "BARENBLATT",
       "BROWN",
@@ -1784,6 +1817,7 @@
     }
   },
   {
+    "title": "Moscow",
     "feeders": [
       "AMY",
       "BOXES",
@@ -1809,6 +1843,7 @@
     }
   },
   {
+    "title": "Kuala Lumpur",
     "feeders": [
       "BALFOUR",
       "BATHTUB",
@@ -1838,6 +1873,7 @@
     }
   },
   {
+    "title": "Buenos Aires",
     "feeders": [
       "AJAX",
       "DEEJAY",
@@ -1866,6 +1902,7 @@
     }
   },
   {
+    "title": "Epcot Center",
     "feeders": [
       "VICE CHANCELLOR",
       "DAGUERREOTYPES",
@@ -1897,6 +1934,7 @@
     }
   },
   {
+    "title": "McMurdo Station",
     "feeders": [
       "BUCKYBALLS",
       "CLOCKWATCHERS",
@@ -1924,6 +1962,7 @@
     }
   },
   {
+    "title": "Paris",
     "feeders": [
       "ECUADOR",
       "DEBAUCHERY",
@@ -2002,6 +2041,7 @@
     }
   },
   {
+    "title": "Castor & Pollux",
     "feeders": [
       "BLITHESOME",
       "FRIDA KAHLO",
@@ -2050,6 +2090,7 @@
     }
   },
   {
+    "title": "1983",
     "feeders": [
       "REDEPLOYED",
       "STRIP",
@@ -2077,6 +2118,7 @@
     }
   },
   {
+    "title": "1952",
     "feeders": [
       "JOCK",
       "DOGES",
@@ -2105,6 +2147,7 @@
     }
   },
   {
+    "title": "1871",
     "feeders": [
       "BROTHER JUNIPER",
       "CRAYFISH CREEK",
@@ -2134,6 +2177,7 @@
     }
   },
   {
+    "title": "1903",
     "feeders": [
       "AISLES",
       "ANOTHER DAY",
@@ -2162,6 +2206,7 @@
     }
   },
   {
+    "title": "1804",
     "feeders": [
       "BISMARCK",
       "HUNDREDTH",
@@ -2188,6 +2233,7 @@
     }
   },
   {
+    "title": "1752",
     "feeders": [
       "AXIS",
       "FINISH LINE",
@@ -2216,6 +2262,7 @@
     }
   },
   {
+    "title": "World 1-1",
     "feeders": [
       "OYSTER",
       "ORANGE PEEL",
@@ -2239,6 +2286,7 @@
     }
   },
   {
+    "title": "World 1-2",
     "feeders": [
       "VERNON DURSLEY",
       "BARRY ALLEN",
@@ -2262,6 +2310,7 @@
     }
   },
   {
+    "title": "World 1-3",
     "feeders": [
       "HANK AARON",
       "SAFETY LAST",
@@ -2286,6 +2335,7 @@
     }
   },
   {
+    "title": "Minus Man",
     "feeders": [
       "INEQUALITY",
       "JOSEPH",
@@ -2388,6 +2438,7 @@
     }
   },
   {
+    "title": "Wall Street",
     "feeders": [
       "AUTUMN",
       "BADMINTON",
@@ -2416,6 +2467,7 @@
     }
   },
   {
+    "title": "Interstellar Spaceship",
     "feeders": [
       "WORLD TOUR",
       "UNFAIR COIN",
@@ -2439,6 +2491,7 @@
     }
   },
   {
+    "title": "Small Katamari",
     "feeders": [
       "CUL DE SAC",
       "DIVERGED",
@@ -2492,6 +2545,7 @@
     }
   },
   {
+    "title": "Frogger",
     "feeders": [
       "MINARCHY",
       "KIBITZ",
@@ -2542,6 +2596,7 @@
     }
   },
   {
+    "title": "A Circus Line",
     "feeders": [
       "BOOKWORM",
       "COCOON",
@@ -2569,6 +2624,7 @@
     }
   },
   {
+    "title": "Okla-Holmes-a!",
     "feeders": [
       "CARPAL",
       "THE SOUTH",
@@ -2625,6 +2681,7 @@
     }
   },
   {
+    "title": "Mayan Fair Lady",
     "feeders": [
       "BATED BREATH",
       "DRUNK TANK",
@@ -2680,6 +2737,7 @@
     }
   },
   {
+    "title": "Ogre of La Mancha",
     "feeders": [
       "ADOBO",
       "COLON",
@@ -2807,6 +2865,7 @@
     }
   },
   {
+    "title": "Chemistry Lab Meta",
     "feeders": [
       "FLOOR MAT",
       "DEWDROP",
@@ -2824,6 +2883,7 @@
       "syntactic",
       "phonetic"
     ],
+    "flavor": "Once you have devised an upgrade for your submarine, call it in.",
     "source": {
       "hunt": "MITMH",
       "year": 2015,
@@ -2832,6 +2892,7 @@
     }
   },
   {
+    "title": "Pod of Dolphins Meta",
     "feeders": [
       "CITYGATES",
       "IMPULSIVE",
@@ -2851,6 +2912,7 @@
       "letter pattern",
       "grid"
     ],
+    "flavor": "Once you have explored enough to develop a new upgrade for your submarine, call it in.",
     "source": {
       "hunt": "MITMH",
       "year": 2015,
@@ -2859,6 +2921,7 @@
     }
   },
   {
+    "title": "Graveyard Meta",
     "feeders": [
       "SUMMER",
       "KERFUFFLE",
@@ -2875,6 +2938,7 @@
       "syntactic",
       "phonetic"
     ],
+    "flavor": "Once you have explored enough to develop a new upgrade for your submarine, call it in.",
     "source": {
       "hunt": "MITMH",
       "year": 2015,
@@ -3047,6 +3111,30 @@
   },
   {
     "feeders": [
+      "Q",
+      "DIRTY LOOSE FLOOR TILE",
+      "LORD OF THE FLIES NOVEL",
+      "Q",
+      "LEAF FROM AN APPLE TREE",
+      "HALF EATEN BOWL OF CHEX",
+      "TARANTULA",
+      "FAMILY FEUD GAME"
+    ],
+    "answer": [
+      "ASSASSIN"
+    ],
+    "tags": [
+      "syntactic"
+    ],
+    "source": {
+      "hunt": "MITMH",
+      "year": 2015,
+      "puzzle": "http://web.mit.edu/puzzle/www/2015/puzzle/finsey_gillhone/",
+      "solution": "http://web.mit.edu/puzzle/www/2015/puzzle/finsey_gillhone/solution/"
+    }
+  },
+  {
+    "feeders": [
       "CUE BALL",
       "YOUTUBE",
       "EYEBALL",
@@ -3068,6 +3156,7 @@
     }
   },
   {
+    "title": "Obedience Training",
     "feeders": [
       "AGFA",
       "I FIB",
@@ -3091,6 +3180,7 @@
     }
   },
   {
+    "title": "Opus",
     "feeders": [
       "ABBOT HALL ART GALLERY",
       "ADVANCE PERSON",
@@ -3343,6 +3433,7 @@
     }
   },
   {
+    "title": "The Broken Bridge",
     "feeders": [
       "ABLATIVE",
       "ASA BUTTERFIELD",
@@ -3376,6 +3467,7 @@
     }
   },
   {
+    "title": "The Crafty Criminal",
     "feeders": [
       "ANGKOR WAT",
       "KHAGAN BEK",
@@ -3395,7 +3487,7 @@
       "syntactic",
       "phrases"
     ],
-    "flavor": "As you arrive in this large and bustling city, you encounter many recent victims of pickpockets. The local cutpurses seem efficient and organized, and after a few well-placed threats, you manage to extract the location of their employer. But confronting him is easier said than done, as the winding network of city streets is difficult to navigate.\nAs night falls, the city becomes even more confusing; in the moonlight, everything looks black and white. You'll really need an experienced guide if you want to find your way around.\nWho can help you locate the criminal mastermind?\n",
+    "flavor": "As you arrive in this large and bustling city, you encounter many recent victims of pickpockets. The local cutpurses seem efficient and organized, and after a few well-placed threats, you manage to extract the location of their employer. But confronting him is easier said than done, as the winding network of city streets is difficult to navigate.\nAs night falls, the city becomes even more confusing; in the moonlight, everything looks black and white. You’ll really need an experienced guide if you want to find your way around.\nWho can help you locate the criminal mastermind?\n",
     "source": {
       "hunt": "MITMH",
       "year": 2017,
@@ -3404,6 +3496,7 @@
     }
   },
   {
+    "title": "Disgust",
     "feeders": [
       "BONE GRAFT",
       "EXCEPT",
@@ -3432,6 +3525,7 @@
     }
   },
   {
+    "title": "Blue Sun 6V4-178-B31 Trace Compression Block",
     "feeders": [
       "INITIAL THREAT",
       "AUSTERE TYPEFACE",
@@ -3444,7 +3538,7 @@
     "tags": [
       "semantic"
     ],
-    "flavor": "Serenity is powered (energized) by twin 6V4-178-B31 trace compression blocks. One side or the other always acts up, but it's usually (typically) in a minor way so we just say (assert) they have character.\nWhat does the crew of Serenity need?\n",
+    "flavor": "Serenity is powered (energized) by twin 6V4-178-B31 trace compression blocks. One side or the other always acts up, but it’s usually (typically) in a minor way so we just say (assert) they have character.\nWhat does the crew of Serenity need?\n",
     "source": {
       "hunt": "MITMH",
       "year": 2018,
@@ -3453,6 +3547,7 @@
     }
   },
   {
+    "title": "Halloween Town/Thanksgiving Town",
     "feeders": [
       "AMBIGUOUS",
       "BLOAT",
@@ -3470,7 +3565,7 @@
     "tags": [
       "syntactic"
     ],
-    "flavor": "Three vampires from Halloween Town have shown up for Thanksgiving dinner, and they're angry that the Pilgrims aren't offering the types of food they like! You're willing to go to great lengths to sort this out. What should you add to the menu?",
+    "flavor": "Three vampires from Halloween Town have shown up for Thanksgiving dinner, and they’re angry that the Pilgrims aren’t offering the types of food they like! You’re willing to go to great lengths to sort this out. What should you add to the menu?",
     "source": {
       "hunt": "MITMH",
       "year": 2019,
@@ -3479,6 +3574,7 @@
     }
   },
   {
+    "title": "Halloween Town/Valentine’s Day Town",
     "feeders": [
       "HATAMOTO",
       "IONE SKYE",
@@ -3496,7 +3592,7 @@
       "syntactic",
       "grid"
     ],
-    "flavor": "A cherub from Valentine's Day Town is wooing a Halloween Town witch. \"Your werewolf boyfriend is too predictable,\" he explains.\n\"Watch how he prowls over every inch of the town square. Whenever he sees a full moon, he turns. And you know he'll turn once again before the next full moon. He winds up back where he started, stuck in a rut.\"\nWith a sly grin, the cherub adds, \"Ever consider dating someone like me?\" What can the werewolf say to save his relationship?\n",
+    "flavor": "A cherub from Valentine’s Day Town is wooing a Halloween Town witch. “Your werewolf boyfriend is too predictable,” he explains:\n“Watch how he prowls over every inch of the town square. Whenever he sees a full moon, he turns. And you know he’ll turn once again before the next full moon. He winds up back where he started, stuck in a rut.”\nWith a sly grin, the cherub adds, “Ever consider dating someone like me?” What can the werewolf say to save his relationship?\n",
     "source": {
       "hunt": "MITMH",
       "year": 2019,
@@ -3505,6 +3601,7 @@
     }
   },
   {
+    "title": "Storybook Pals",
     "feeders": [
       "ALEUROMANCY",
       "ALL FOR ONE",
@@ -3522,7 +3619,7 @@
       "syntactic",
       "grid"
     ],
-    "flavor": "The children are quite cross at the shoddy condition of the Storybook Forest's animatronics. What would improve them?",
+    "flavor": "The children are quite cross at the shoddy condition of the Storybook Forest’s animatronics. What would improve them?",
     "source": {
       "hunt": "MITMH",
       "year": 2020,
@@ -3531,6 +3628,7 @@
     }
   },
   {
+    "title": "Carousel",
     "feeders": [
       "AMERICAN LEAGUER",
       "BOLD STROKE",
@@ -3552,7 +3650,7 @@
       "syntactic",
       "overlapping"
     ],
-    "flavor": "People can't seem to get on the carousel horses! What's the problem?",
+    "flavor": "People can’t seem to get on the carousel horses! What’s the problem?",
     "source": {
       "hunt": "MITMH",
       "year": 2020,
@@ -3561,6 +3659,7 @@
     }
   },
   {
+    "title": "The Castle",
     "feeders": [
       "CRISPIN LIPSCOMB",
       "FIREBALL ROBERTS",
@@ -3575,7 +3674,7 @@
     "tags": [
       "syntactic"
     ],
-    "flavor": "Penny Park's castle has an ostentatious, stately, capitalist facade. The flagstones initially look historic, but investigations have yet to pan out—who will handle it from here?",
+    "flavor": "Penny Park’s castle has an ostentatious, stately, capitalist facade. The flagstones initially look historic, but investigations have yet to pan out—who will handle it from here?",
     "source": {
       "hunt": "MITMH",
       "year": 2020,
@@ -3584,6 +3683,7 @@
     }
   },
   {
+    "title": "Zeus",
     "feeders": [
       "ANGST",
       "BEERS",
@@ -3597,7 +3697,7 @@
     "tags": [
       "syntactic"
     ],
-    "flavor": "In 1988, two centurions unleashed their animal fury to save Zeus's daughter, but they have mostly reverted back by now... or have they?",
+    "flavor": "In 1988, two centurions unleashed their animal fury to save Zeus's daughter, but they have mostly reverted back by now… or have they?",
     "source": {
       "hunt": "MITMH",
       "year": 2020,
@@ -3606,6 +3706,7 @@
     }
   },
   {
+    "title": "Jack",
     "feeders": [
       "FEET",
       "FIRE",
@@ -3627,6 +3728,7 @@
     }
   },
   {
+    "title": "Sam",
     "feeders": [
       "ACM",
       "CHAIN",
@@ -3649,6 +3751,7 @@
     }
   },
   {
+    "title": "Safari Adventure",
     "feeders": [
       "BURNT",
       "FEET",
@@ -3677,6 +3780,7 @@
     }
   },
   {
+    "title": "The Swimming Hole",
     "feeders": [
       "DNA",
       "HEAP",
@@ -3713,6 +3817,7 @@
     }
   },
   {
+    "title": "New House",
     "feeders": [
       "COSMOPOLITAN",
       "FUEGO",
@@ -3891,6 +3996,28 @@
   },
   {
     "feeders": [
+      "TESTED",
+      "DEADLOCKS",
+      "SHINS",
+      "FEET",
+      "DOG-EARS"
+    ],
+    "answer": [
+      "BARELY"
+    ],
+    "tags": [
+      "syntactic"
+    ],
+    "source": {
+      "hunt": "MITMH",
+      "year": 2021,
+      "puzzle": "https://puzzles.mit.edu/2021/puzzle/pcluers/",
+      "solution": "https://puzzles.mit.edu/2021/puzzle/pcluers/solution/"
+    }
+  },
+  {
+    "title": "The Case of the Missing Component",
+    "feeders": [
       "ALAMOGORDO",
       "BIBLIOKLEPT",
       "BROOK",
@@ -3922,6 +4049,7 @@
     }
   },
   {
+    "title": "Reference Desk",
     "feeders": [
       "STAND TALL",
       "BROADWAY",
@@ -3980,6 +4108,7 @@
     }
   },
   {
+    "title": "The Filing Cabinet",
     "feeders": [
       "COMA WHITE",
       "CONSULTING DETECTIVE",
@@ -4014,6 +4143,7 @@
     }
   },
   {
+    "title": "Judges of the Underworld",
     "feeders": [
       "CUTLERY",
       "GRAHAM CRACKER",
@@ -4044,6 +4174,7 @@
     }
   },
   {
+    "title": "Scylla and Charybdis",
     "feeders": [
       "A CRYSTAL AGE",
       "CARLTON FISK",
@@ -4073,6 +4204,7 @@
     }
   },
   {
+    "title": "The Shala of Thermopylae",
     "feeders": [
       "CHRIS WEDGE",
       "DEMOPOLIS CHALK",
@@ -4104,6 +4236,7 @@
     }
   },
   {
+    "title": "Shade of Wealth",
     "feeders": [
       "MERMAN",
       "NAGARA",
@@ -4164,6 +4297,7 @@
     }
   },
   {
+    "title": "The Jewelry Store",
     "feeders": [
       "CHIFFONIER",
       "CREME CARAMEL",
@@ -4191,6 +4325,7 @@
     }
   },
   {
+    "title": "The Art Gallery",
     "feeders": [
       "BATH BRICK",
       "BIRD ORCHID",
@@ -4247,6 +4382,7 @@
     }
   },
   {
+    "title": "Mixed Messaging",
     "feeders": [
       "ABS",
       "ANSWERS",
@@ -4279,6 +4415,7 @@
     }
   },
   {
+    "title": "Music Meta",
     "feeders": [
       "BRUT IMPERIAL",
       "CHOKE KNOBS",
@@ -4404,6 +4541,7 @@
     }
   },
   {
+    "title": "The Fountain",
     "feeders": [
       "THICCEST",
       "EISNER NOMINEE",
@@ -4431,6 +4569,7 @@
     }
   },
   {
+    "title": "A First Date",
     "feeders": [
       "CRANBERRY",
       "ORANGE",
@@ -4452,6 +4591,7 @@
     }
   },
   {
+    "title": "Campaign Slogans",
     "feeders": [
       "REAL PLANS FOR REAL PEOPLE",
       "BLAINE, BLAINE, JAMES G. BLAINE, THE CONTINENTAL LIAR FROM THE STATE OF MAINE",
@@ -4478,6 +4618,7 @@
     }
   },
   {
+    "title": "Final Jeopardy!",
     "feeders": [
       "AFTER THIS",
       "ARE NAMED",
@@ -4498,6 +4639,7 @@
     }
   },
   {
+    "title": "The Mystery of the Set List",
     "feeders": [
       "CAT'S IN THE OUTFIELD",
       "COME AT EILEEN",
@@ -4531,6 +4673,7 @@
     }
   },
   {
+    "title": "King Arthur",
     "feeders": [
       "A SONG",
       "STUNT RIDER",
@@ -4552,6 +4695,7 @@
     }
   },
   {
+    "title": "Selecting the Slogan",
     "feeders": [
       "TESTED BY DUMMIES, DRIVEN BY THE INTELLIGENT",
       "BAD NEWS FOR TOOTH FAIRIES",
@@ -4585,6 +4729,7 @@
     }
   },
   {
+    "title": "Our Purpose",
     "feeders": [
       "AFFAIR",
       "JUST ME",
@@ -4606,6 +4751,7 @@
     }
   },
   {
+    "title": "The Avatar Cycle",
     "feeders": [
       "ALBACORE",
       "NEPHEW",
@@ -4654,6 +4800,7 @@
     }
   },
   {
+    "title": "Talent Contest",
     "feeders": [
       "APPLE",
       "EINKORN",
@@ -4674,7 +4821,7 @@
     "tags": [
       "semantic"
     ],
-    "flavor": "As you complete the stations, you size up your competitors -- many of whom are having discussions with their mentors -- and hope that luck will always be in your favour. But what can you offer to win the judges' approval?",
+    "flavor": "As you complete the stations, you size up your competitors -- many of whom are having discussions with their mentors -- and hope that luck will always be in your favour.\nBut what can you offer to win the judges' approval?\n",
     "source": {
       "hunt": "REDDOT",
       "year": 2017,
@@ -4683,6 +4830,7 @@
     }
   },
   {
+    "title": "Failed Lab Experiment",
     "feeders": [
       "BRONCO",
       "ENGINATOR",
@@ -4701,7 +4849,7 @@
       "syntactic",
       "periodic table"
     ],
-    "flavor": "To your dismay, you were unable to recreate the serum with the ingredients you gathered. You suspect that the ingredients have been contaminated with an unknown impurity. What is the impurity?",
+    "flavor": "To your dismay, you were unable to recreate the serum with the ingredients you gathered. You suspect that the ingredients have been contaminated with an unknown impurity.\nWhat is the impurity?\n",
     "source": {
       "hunt": "REDDOT",
       "year": 2018,
@@ -4710,6 +4858,7 @@
     }
   },
   {
+    "title": "Fairground",
     "feeders": [
       "ACAI LUNCH",
       "DANCING HORSES",
@@ -4736,6 +4885,7 @@
     }
   },
   {
+    "title": "In Town",
     "feeders": [
       "UNENDING STRUGGLE",
       "VILLAGE OFFICER",
@@ -4762,6 +4912,7 @@
     }
   },
   {
+    "title": "On the Beach",
     "feeders": [
       "BAZAAR DILEMMA",
       "FLIPPROOF",
@@ -4789,6 +4940,7 @@
     }
   },
   {
+    "title": "Where's Waldo Now",
     "feeders": [
       "AHEAD",
       "CLASH",
@@ -4820,6 +4972,7 @@
     }
   },
   {
+    "title": "Communiter",
     "feeders": [
       "MARIO",
       "GOOFUS",
@@ -4895,6 +5048,7 @@
     }
   },
   {
+    "title": "Evidence Meta",
     "feeders": [
       "HARMONY",
       "MISUNDERSTOOD",
@@ -4911,6 +5065,7 @@
       "syntactic",
       "substring"
     ],
+    "flavor": "Using the answers from the Evidence puzzles you have solved, you should be able to help me to deduce the murder weapon used.",
     "source": {
       "hunt": "SGPH",
       "year": 2017,
@@ -4943,6 +5098,7 @@
     }
   },
   {
+    "title": "Sonic Tank",
     "feeders": [
       "CUP",
       "FORMAL",
@@ -4977,6 +5133,7 @@
     }
   },
   {
+    "title": "The Death of the Library",
     "feeders": [
       "ADVANCE SCOUT",
       "CLOUD SEEDING",
@@ -5057,6 +5214,7 @@
     }
   },
   {
+    "title": "Spark's Stolen Valor",
     "feeders": [
       "FIREBIRD XL",
       "OPENING CEREMONY",

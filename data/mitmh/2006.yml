@@ -2,13 +2,14 @@
 hunt: MITMH
 metas:
   - year: 2006
+    title: Boston
     feeders:
       - CLEVELAND
       - MICROBREWER
       - PETITE
-      - POSSESSIVELY
       - POTATOES
       - RADAR
+      - REASSESSMENT
       - RESERVE
       - SYNONYMOUS
       - WILDLIFE PARKS
@@ -20,6 +21,7 @@ metas:
     puzzle: http://web.mit.edu/puzzle/www/2006/puzzles/boston/
     solution: http://web.mit.edu/puzzle/www/2006/metas/boston.html
   - year: 2006
+    title: Cambridge
     feeders:
       - EXCLAMATION POINT
       - GUNSHOT
@@ -36,6 +38,7 @@ metas:
     puzzle: http://web.mit.edu/puzzle/www/2006/puzzles/cambridge/
     solution: http://web.mit.edu/puzzle/www/2006/metas/cambridge.html
   - year: 2006
+    title: Washington
     feeders:
       - BARENBLATT
       - BROWN
@@ -52,6 +55,7 @@ metas:
     puzzle: http://web.mit.edu/puzzle/www/2006/puzzles/washington/
     solution: http://web.mit.edu/puzzle/www/2006/metas/washington.html
   - year: 2006
+    title: Moscow
     feeders:
       - AMY
       - BOXES
@@ -69,6 +73,7 @@ metas:
     puzzle: http://web.mit.edu/puzzle/www/2006/puzzles/moscow/
     solution: http://web.mit.edu/puzzle/www/2006/metas/moscow.html
   - year: 2006
+    title: Kuala Lumpur
     feeders:
       - BALFOUR
       - BATHTUB
@@ -90,6 +95,7 @@ metas:
     puzzle: http://web.mit.edu/puzzle/www/2006/puzzles/kuala_lumpur/
     solution: http://web.mit.edu/puzzle/www/2006/metas/kuala_lumpur.html
   - year: 2006
+    title: Buenos Aires
     feeders:
       - AJAX
       - DEEJAY
@@ -110,6 +116,7 @@ metas:
     puzzle: http://web.mit.edu/puzzle/www/2006/puzzles/buenos_aires/
     solution: http://web.mit.edu/puzzle/www/2006/metas/buenos_aires.html
   - year: 2006
+    title: Epcot Center
     feeders:
       - VICE CHANCELLOR
       - DAGUERREOTYPES
@@ -133,6 +140,7 @@ metas:
     puzzle: http://web.mit.edu/puzzle/www/2006/puzzles/epcot_center/
     solution: http://web.mit.edu/puzzle/www/2006/metas/epcot_center.html
   - year: 2006
+    title: McMurdo Station
     feeders:
       - BUCKYBALLS
       - CLOCKWATCHERS
@@ -152,6 +160,7 @@ metas:
     puzzle: http://web.mit.edu/puzzle/www/2006/puzzles/mcmurdo_station/
     solution: http://web.mit.edu/puzzle/www/2006/metas/mcmurdo_station.html
   - year: 2006
+    title: Paris
     feeders:
       - ECUADOR
       - DEBAUCHERY

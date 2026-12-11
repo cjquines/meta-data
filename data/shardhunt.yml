@@ -2,6 +2,7 @@
 hunt: Shardhunt
 metas:
   - year: 2023
+    title: The Death of the Library
     feeders:
       - ADVANCE SCOUT
       - CLOUD SEEDING
