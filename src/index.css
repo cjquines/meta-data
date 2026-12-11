@@ -18,6 +18,15 @@ body {
   margin: 0;
 }
 
+h2 {
+  font-size: 1.5em;
+  margin: 1rem 0;
+}
+
+p {
+  margin: 1rem 0;
+}
+
 a {
   color: var(--theme-color);
   text-decoration: underline;
