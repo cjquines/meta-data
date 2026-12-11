@@ -1,0 +1,23 @@
+pre-commit:
+  jobs:
+    - name: build-data
+      glob:
+        - "data/*.yml"
+        - "data/**/*.yml"
+        - "scripts/*.ts"
+      run: >-
+        npm run build:data &&
+        git add src/metadata.json src/metadata.schema.json data/*.schema.json README.md
+    - group:
+        parallel: true
+        jobs:
+          - name: format
+            glob: "*.{js,ts,tsx,css,html,json,md,yml}"
+            run: npx prettier --write --ignore-unknown {staged_files}
+            stage_fixed: true
+          - name: lint
+            glob: "*.{js,ts,tsx}"
+            run: npx eslint --no-warn-ignored {staged_files}
+          - name: typecheck
+            glob: "*.{js,ts,tsx}"
+            run: npm run typecheck
