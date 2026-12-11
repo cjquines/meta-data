@@ -102,4 +102,5 @@
 
 .flavor {
   font-style: italic;
+  white-space: pre-line;
 }
